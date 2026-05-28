@@ -84,6 +84,18 @@ projeto:
 
 Altere `config.yaml` para adaptar o pipeline a outra banca, cargo ou tribunal sem mexer no código.
 
+## Dados
+
+Os arquivos de dados não estão versionados neste repositório. Faça o download e coloque o conteúdo dentro das pastas correspondentes em `data/`:
+
+**[Download dos dados no Google Drive](https://drive.google.com/drive/folders/19rBUwTvTu5fcCzKGX7OADXGyRb5RAO0a)**
+
+| Pasta destino | Conteúdo |
+|---|---|
+| `data/raw/` | Questões brutas (JSON, PDF) |
+| `data/processed/` | Arquivos intermediários (JSONL, JSON) |
+| `data/output/` | Simulados gerados (.tex) |
+
 ## Compilando o LaTeX
 
 Com o arquivo `.tex` gerado em `data/output/`, compile com:
