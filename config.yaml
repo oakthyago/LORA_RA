@@ -1,0 +1,24 @@
+modelo:
+  nome: gpt-5.2
+  temperatura: 0.55
+  max_tokens: 1200
+
+projeto:
+  banca: CESGRANRIO
+  cargo: Cientista de Dados
+  tribunal: TJ-RJ
+  ano: 2026
+
+dados:
+  raw: data/raw
+  processed: data/processed
+  output: data/output
+
+arquivos:
+  treino_entrada: questoes_cesgranrio_treinamento.json
+  treino_saida: treino_lora.jsonl
+  rag_entrada: questoes_TJRJ.json
+  rag_saida: input_rag_TJRJ.jsonl
+  refinamento_entrada: questoes_para_refinar.jsonl
+  refinamento_saida: questoes_refinadas.json
+  latex_saida: simulado_final.tex

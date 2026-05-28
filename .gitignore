@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Dados brutos e saídas geradas (não versionar arquivos grandes ou sensíveis)
+data/raw/
+data/processed/
+data/output/
+
+# Logs
+logs/
+
+# Chaves de API e variáveis de ambiente
+.env
+*.env
+
+# Modelos e pesos
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# LaTeX auxiliares
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
